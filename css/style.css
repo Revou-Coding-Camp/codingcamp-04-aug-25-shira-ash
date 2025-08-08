@@ -1,0 +1,599 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+body {
+	font-family: "Nunito", sans-serif;
+	background: #060c1a;
+	margin: 0;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	user-select: none;
+	min-height: 100vh;
+}
+
+h1 {
+	text-transform: capitalize;
+	font-weight: 900;
+	font-size: 3rem;
+	letter-spacing: 3px;
+	color: #65bcff;
+	text-shadow: 0 0 4px #8e90e9, 0 0 5px #6a7eee, 0 0 10px #5a75eb;
+}
+
+.container {
+	display: flex;
+	width: 80%;
+	flex-direction: column;
+	align-items: center;
+	background: #151922;
+	padding: 0 2rem 2rem 2rem;
+	border-radius: 10px;
+	box-shadow: 0 0 25px rgba(29, 44, 175, 0.5);
+	gap: 2rem;
+	margin: 4rem 0;
+}
+
+.summary-wrapper {
+	display: flex;
+	gap: 2rem;
+	border-radius: 12px;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.items-task-todo {
+	display: flex;
+	align-items: center;
+	border-radius: 15px;
+	box-shadow: 0 0 10px rgba(57, 66, 143, 0.5);
+	padding: 0 20px;
+	width: 18rem;
+}
+
+.summary-progress h2 {
+	text-transform: uppercase;
+	color: #a6adba;
+	font-size: 12px;
+	letter-spacing: 2px;
+	font-weight: 900;
+}
+
+.summary-progress span {
+	font-size: 45px;
+	font-weight: 800;
+}
+
+.totaltask {
+	color: rgb(141, 45, 252);
+}
+
+.completed {
+	color: rgb(50, 204, 166);
+}
+
+.pending {
+	color: rgb(211, 211, 32);
+}
+
+.progress {
+	color: rgb(21, 200, 255);
+}
+
+.items-task-todo svg {
+	margin-left: auto;
+	margin-right: 0;
+}
+
+.progress-bar-wrapper {
+	height: 15px;
+	background: #a3a3a3;
+	border-radius: 10px;
+	overflow: hidden;
+	width: 100%;
+	box-shadow: 0 0 20px rgba(68, 85, 236, 0.5);
+}
+
+.progress-bar {
+	height: 100%;
+	background: #2c3ff0;
+	width: 10%;
+	border-radius: 10px;
+	transition: width 0.3s ease;
+}
+
+.task-input-wrapper {
+	display: flex;
+	gap: 1rem;
+	width: 100%;
+	align-items: center;
+}
+
+input {
+	background: transparent;
+	box-shadow: 0 0 5px rgb(0, 26, 255);
+	border-radius: 10px;
+	outline: none;
+	border: none;
+	padding: 12px 15px;
+	color: #5a75eb;
+	letter-spacing: 1px;
+	font-weight: 700;
+	font-size: 17px;
+}
+
+input:focus,
+input:hover {
+	transition: 0.3s ease-in-out;
+	box-shadow: 0 0 15px rgb(0, 26, 255);
+}
+
+.input-task {
+	width: 100%;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+	opacity: 0;
+}
+
+select {
+	background: transparent;
+	border: none;
+}
+
+button {
+	font-family: "Nunito", sans-serif;
+	background: transparent;
+	border: none;
+	flex-shrink: 0;
+}
+
+.custom-date {
+	position: relative;
+	display: inline-block;
+	margin-left: auto;
+}
+
+.custom-date input[type="date"] {
+	background: transparent;
+	border-radius: 10px;
+	outline: none;
+	border: none;
+	letter-spacing: 1px;
+	position: relative;
+	padding-right: 30px;
+	text-transform: uppercase;
+}
+
+.custom-date input[type="date"]::-webkit-calendar-picker-indicator {
+	opacity: 0;
+	position: absolute;
+	cursor: pointer;
+	right: 10px;
+}
+
+.custom-date svg {
+	position: absolute;
+	top: 50%;
+	right: 10px;
+	transform: translateY(-50%);
+	color: #5a75eb;
+	pointer-events: none;
+}
+
+.add-task-button {
+	margin: 0;
+	background: #2c3ff0;
+	border-radius: 10px;
+	width: 40px;
+	height: 40px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: rgb(255, 255, 255);
+	font-size: 20px;
+	cursor: pointer;
+	box-shadow: 0 0 10px rgb(0, 26, 255);
+}
+
+.add-task-button:hover {
+	transition: 0.4s ease-in-out;
+	transform: scale(1.03);
+	background-color: #2536d4;
+}
+
+.task-control-wrapper {
+	display: flex;
+	width: 100%;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.search-input-task-wrapper {
+	display: flex;
+	align-items: center;
+	background: transparent;
+	box-shadow: 0 0 5px rgb(0, 26, 255);
+	border-radius: 10px;
+	color: #5a75eb;
+	align-items: center;
+	width: 30%;
+	flex-shrink: 0;
+}
+
+.search-input-task-wrapper:focus,
+.search-input-task-wrapper:hover {
+	transition: 0.3s ease-in-out;
+	box-shadow: 0 0 15px rgb(0, 26, 255);
+}
+
+.search-input-task-wrapper svg {
+	width: 24px;
+	height: 24px;
+	margin-left: 1rem;
+}
+
+.search-input-task-wrapper input {
+	box-shadow: none;
+	width: 100%;
+	margin-right: 5px;
+}
+
+.dropdown {
+	position: relative;
+	display: inline-block;
+}
+
+.dropdown-button {
+	padding: 12px 15px;
+	border-radius: 10px;
+	cursor: pointer;
+	display: flex;
+	align-items: center;
+	color: #5a75eb;
+	box-shadow: 0 0 5px rgb(0, 26, 255);
+	gap: 10px;
+}
+
+.dropdown-button span {
+	font-family: "Nunito", sans-serif;
+	letter-spacing: 2px;
+	font-weight: 800;
+	font-size: 15px;
+	text-transform: uppercase;
+}
+
+.dropdown-button:focus,
+.dropdown-button:hover {
+	transition: 0.3s ease-in-out;
+	box-shadow: 0 0 15px rgb(0, 26, 255);
+}
+
+.dropdown-button svg {
+	width: 20px;
+	height: 20px;
+}
+
+.dropdown-content {
+	opacity: 0;
+	transform: translateY(10px);
+	pointer-events: none;
+	transition: 0.3s ease-in-out;
+	display: flex;
+	flex-direction: column;
+	position: absolute;
+	top: 130%;
+	left: 0;
+	background-color: #2a2a3a;
+	min-width: 160px;
+	overflow: hidden;
+	border-radius: 10px;
+	padding: 10px;
+	box-shadow: 0 0 10px rgb(0, 26, 255);
+	z-index: 1;
+}
+
+.dropdown-content button {
+	font-family: "Nunito", sans-serif;
+	width: 100%;
+	text-align: left;
+	color: white;
+	cursor: pointer;
+	margin-bottom: 5px;
+	color: #5a75eb;
+	letter-spacing: 1px;
+	font-size: 16px;
+	font-weight: 800;
+	padding: 5px 10px;
+}
+
+.dropdown-content.show {
+	opacity: 1;
+	transform: translateY(0);
+	pointer-events: auto;
+}
+
+.dropdown-content button:last-child {
+	margin-bottom: 0;
+}
+
+.dropdown-content button:hover {
+	background-color: #060c1a;
+	border-radius: 10px;
+	transition: 0.2s ease-in-out;
+}
+
+.sort-delete-wrapper {
+	width: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.delete-task-button {
+	background: rgb(226, 47, 47);
+	border-radius: 10px;
+	color: white;
+	font-size: 16px;
+	font-weight: 800;
+	padding: 8px 16px;
+	letter-spacing: 2px;
+	text-transform: uppercase;
+	box-shadow: 0 0 10px rgb(197, 4, 4);
+	cursor: pointer;
+}
+
+.delete-task-button:hover {
+	transition: 0.4s ease-in-out;
+	transform: scale(1.02);
+	background-color: #c90a0a;
+}
+
+.task-table {
+	width: 100%;
+	border-radius: 10px;
+	overflow: hidden;
+}
+
+.task-header {
+	display: grid;
+	align-items: center;
+	grid-template-columns: 3fr 1fr 1fr 1fr;
+	padding: 1rem;
+	text-transform: uppercase;
+	font-size: 12px;
+	font-weight: 900;
+	letter-spacing: 2px;
+	color: white;
+}
+
+.task-body {
+	text-align: center;
+	color: white;
+}
+
+.task-body span {
+	display: block;
+	margin-top: 2rem;
+	grid-column: 1 / -1;
+}
+
+.task-row {
+	display: grid;
+	align-items: center;
+	grid-template-columns: 3fr 1fr 1fr 1fr;
+	padding: 1rem;
+	text-align: left;
+	border-top: 1px solid #08218f;
+	letter-spacing: 1px;
+	font-weight: 700;
+}
+
+.task-text-inrow {
+	width: 90%;
+	font-size: 18px;
+}
+
+.due-date {
+	font-size: 15px;
+}
+
+.status {
+	font-weight: bold;
+	border-radius: 15px;
+	width: fit-content;
+	color: white;
+	align-self: center;
+	padding: 5px 15px;
+	font-size: 13px;
+	font-weight: 800;
+}
+
+.completed-status {
+	background-color: rgb(14, 139, 20);
+}
+
+.pending-status {
+	background-color: rgb(206, 159, 4);
+}
+
+.action-task-cell {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.mark-completed-pending,
+.delete-single-task {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 5px;
+	cursor: pointer;
+	padding: 5px 8px;
+	color: white;
+	position: relative;
+}
+
+.mark-completed-pending svg,
+.delete-single-task svg {
+	width: 24px;
+	height: 24px;
+}
+
+.toggle-completed {
+	background-color: #f0ad4e;
+}
+
+.toggle-pending {
+	background-color: #4caf50;
+}
+
+.delete-single-task {
+	background-color: red;
+}
+
+.custom-tooltip {
+	position: absolute;
+	bottom: 125%;
+	left: 50%;
+	transform: translateX(-50%);
+	background-color: rgb(255, 255, 255);
+	color: rgb(0, 0, 0);
+	padding: 6px 10px;
+	border-radius: 5px;
+	font-size: 12px;
+	white-space: nowrap;
+	opacity: 0;
+	visibility: hidden;
+	transition: 0.2s ease-in-out;
+	z-index: 1000;
+	pointer-events: none;
+	font-weight: 700;
+	letter-spacing: 1px;
+}
+
+.mark-completed-pending:hover .custom-tooltip,
+.delete-single-task:hover .custom-tooltip {
+	opacity: 1;
+	visibility: visible;
+}
+
+@keyframes fadeIn {
+	from {
+		transform: translate(-50%, -60%);
+		opacity: 0;
+	}
+	to {
+		transform: translate(-50%, -50%);
+		opacity: 1;
+	}
+}
+
+.toast {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+	position: fixed;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	background-color: #4ade80;
+	color: white;
+	padding: 1rem 2rem;
+	border-radius: 10px;
+	font-size: 1rem;
+	font-weight: 800;
+	letter-spacing: 1px;
+	box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+	z-index: 9999;
+	opacity: 1;
+	transition: 0.5s ease;
+	animation: fadeIn 0.5s ease;
+}
+
+.toast svg {
+	width: 24px;
+	height: 24px;
+}
+
+.toast.hide {
+	opacity: 0;
+}
+
+.custom-modal-overlay {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100vw;
+	height: 100vh;
+	background-color: rgba(0, 0, 0, 0.5);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	z-index: 9999;
+}
+
+@keyframes fadeInn {
+	from {
+		opacity: 0;
+	}
+	to {
+		opacity: 1;
+	}
+}
+
+.custom-modal {
+	background-color: white;
+	padding: 20px 30px;
+	border-radius: 10px;
+	box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+	text-align: center;
+	max-width: 300px;
+	font-size: 18px;
+	font-weight: 700;
+	font-family: "Nunito", sans-serif;
+	letter-spacing: 1px;
+	transition: 0.5s ease;
+	animation: fadeInn 0.5s ease;
+}
+
+.modal-buttons {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin-top: 25px;
+	display: flex;
+	gap: 20px;
+}
+
+.modal-buttons button {
+	padding: 8px 17px;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+	font-weight: 800;
+	letter-spacing: 1px;
+}
+
+.confirm-btn {
+	background-color: #dc2626;
+	color: white;
+}
+
+.confirm-btn:hover {
+	transition: 0.4s ease-in-out;
+	transform: scale(1.02);
+	background-color: #ca1c1c;
+}
+
+.cancel-btn {
+	background-color: #e5e7eb;
+	color: #000000;
+}
+
+.cancel-btn:hover {
+	transition: 0.4s ease-in-out;
+	transform: scale(1.02);
+	background-color: #ccc4c4;
+}

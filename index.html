@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>To Do List</title>
+		<link rel="stylesheet" href="./css/style.css" />
+	</head>
+	<body>
+		<div class="container">
+			<h1>todo list</h1>
+			<div class="summary-wrapper">
+				<div class="items-task-todo totaltask">
+					<div class="summary-progress">
+						<h2>total task</h2>
+						<span fill="currentColor">0</span>
+					</div>
+					<svg
+						xmlns="http://www.w3.org/2000/svg"
+						width="24"
+						height="24"
+						viewBox="0 0 24 24"
+					>
+						<path
+							fill="currentColor"
+							d="M7 1h10v2h4v20H3V3h4zm0 4H5v16h14V5h-2v2H7zm8-2H9v2h6zm-6 8h6v2H9zm0 4h6v2H9z"
+						/>
+					</svg>
+				</div>
+				<div class="items-task-todo completed">
+					<div class="summary-progress">
+						<h2>completed</h2>
+						<span fill="currentColor">0</span>
+					</div>
+					<svg
+						xmlns="http://www.w3.org/2000/svg"
+						width="24"
+						height="24"
+						viewBox="0 0 24 24"
+					>
+						<path
+							fill="currentColor"
+							d="M7 1h10v2h4v20H3V3h4zm0 4H5v16h14V5h-2v2H7zm8-2H9v2h6zm-6 8h6v2H9zm0 4h6v2H9z"
+						/>
+					</svg>
+				</div>
+				<div class="items-task-todo pending">
+					<div class="summary-progress">
+						<h2>pending</h2>
+						<span fill="currentColor">0</span>
+					</div>
+					<svg
+						xmlns="http://www.w3.org/2000/svg"
+						w
+						idth="24"
+						height="24"
+						viewBox="0 0 24 24"
+					>
+						<path
+							fill="currentColor"
+							d="M7 1h10v2h4v20H3V3h4zm0 4H5v16h14V5h-2v2H7zm8-2H9v2h6zm-6 8h6v2H9zm0 4h6v2H9z"
+						/>
+					</svg>
+				</div>
+				<div class="items-task-todo progress">
+					<div class="summary-progress">
+						<h2>progress</h2>
+						<span fill="currentColor">0%</span>
+					</div>
+					<svg
+						xmlns="http://www.w3.org/2000/svg"
+						width="24"
+						height="24"
+						viewBox="0 0 24 24"
+					>
+						<path
+							fill="currentColor"
+							d="M7 1h10v2h4v20H3V3h4zm0 4H5v16h14V5h-2v2H7zm8-2H9v2h6zm-6 8h6v2H9zm0 4h6v2H9z"
+						/>
+					</svg>
+				</div>
+			</div>
+
+			<div class="progress-bar-wrapper">
+				<div id="progressBar" class="progress-bar"></div>
+			</div>
+
+			<div class="task-input-wrapper">
+				<input
+					class="input-task"
+					type="text"
+					placeholder="Add a todo...."
+					spellcheck="false"
+				/>
+				<div class="custom-date">
+					<input type="date" />
+					<svg
+						xmlns="http://www.w3.org/2000/svg"
+						width="20"
+						height="20"
+						viewBox="0 0 24 24"
+					>
+						<path
+							fill="currentColor"
+							d="M19 4h-2V3a1 1 0 0 0-2 0v1H9V3a1 1 0 0 0-2 0v1H5a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3m1 15a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-7h16Zm0-9H4V7a1 1 0 0 1 1-1h2v1a1 1 0 0 0 2 0V6h6v1a1 1 0 0 0 2 0V6h2a1 1 0 0 1 1 1Z"
+						/>
+					</svg>
+				</div>
+
+				<button class="add-task-button">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12">
+						<path
+							fill="currentColor"
+							d="M6 1.75a.75.75 0 0 1 .75.75v2.75H9.5a.75.75 0 0 1 0 1.5H6.75V9.5a.75.75 0 0 1-1.5 0V6.75H2.5a.75.75 0 0 1 0-1.5h2.75V2.5A.75.75 0 0 1 6 1.75"
+						/>
+					</svg>
+				</button>
+			</div>
+
+			<div class="task-control-wrapper">
+				<div class="search-input-task-wrapper">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+						<g fill="none" fill-rule="evenodd">
+							<path
+								d="m12.593 23.258l-.011.002l-.071.035l-.02.004l-.014-.004l-.071-.035q-.016-.005-.024.005l-.004.01l-.017.428l.005.02l.01.013l.104.074l.015.004l.012-.004l.104-.074l.012-.016l.004-.017l-.017-.427q-.004-.016-.017-.018m.265-.113l-.013.002l-.185.093l-.01.01l-.003.011l.018.43l.005.012l.008.007l.201.093q.019.005.029-.008l.004-.014l-.034-.614q-.005-.018-.02-.022m-.715.002a.02.02 0 0 0-.027.006l-.006.014l-.034.614q.001.018.017.024l.015-.002l.201-.093l.01-.008l.004-.011l.017-.43l-.003-.012l-.01-.01z"
+							/>
+							<path
+								fill="currentColor"
+								d="M10.5 4a6.5 6.5 0 1 0 0 13a6.5 6.5 0 0 0 0-13M2 10.5a8.5 8.5 0 1 1 15.176 5.262l3.652 3.652a1 1 0 0 1-1.414 1.414l-3.652-3.652A8.5 8.5 0 0 1 2 10.5M9.5 7a1 1 0 0 1 1-1a4.5 4.5 0 0 1 4.5 4.5a1 1 0 1 1-2 0A2.5 2.5 0 0 0 10.5 8a1 1 0 0 1-1-1"
+							/>
+						</g>
+					</svg>
+					<input
+						class="input-search-task"
+						type="text"
+						placeholder="Search task..."
+						spellcheck="false"
+					/>
+				</div>
+
+				<div class="dropdown">
+					<button class="dropdown-button" id="dropdownBtnFilter">
+						<svg
+							xmlns="http://www.w3.org/2000/svg"
+							viewBox="0 0 24 24"
+						>
+							<path
+								fill="none"
+								stroke="currentColor"
+								stroke-linecap="round"
+								stroke-miterlimit="10"
+								stroke-width="1.5"
+								d="M21.25 12H8.895m-4.361 0H2.75m18.5 6.607h-5.748m-4.361 0H2.75m18.5-13.214h-3.105m-4.361 0H2.75m13.214 2.18a2.18 2.18 0 1 0 0-4.36a2.18 2.18 0 0 0 0 4.36Zm-9.25 6.607a2.18 2.18 0 1 0 0-4.36a2.18 2.18 0 0 0 0 4.36Zm6.607 6.608a2.18 2.18 0 1 0 0-4.361a2.18 2.18 0 0 0 0 4.36Z"
+							/>
+						</svg>
+						<span>filter</span>
+					</button>
+					<div class="dropdown-content" id="dropdownMenuFilter">
+						<button>All Tasks</button>
+						<button>Pending</button>
+						<button>Completed</button>
+					</div>
+				</div>
+			</div>
+
+			<div class="sort-delete-wrapper">
+				<div class="dropdown">
+					<button class="dropdown-button" id="dropdownBtnSort">
+						<svg
+							xmlns="http://www.w3.org/2000/svg"
+							viewBox="0 0 24 24"
+						>
+							<path
+								fill="currentColor"
+								d="M8 16H4l6 6V2H8zm6-11v17h2V8h4l-6-6z"
+							/>
+						</svg>
+						<span>sort</span>
+					</button>
+					<div class="dropdown-content" id="dropdownMenuSort">
+						<button>Newest</button>
+						<button>Oldest</button>
+						<button>A-Z</button>
+						<button>Z-A</button>
+					</div>
+				</div>
+
+				<button class="delete-task-button">delete all</button>
+			</div>
+
+			<div class="task-table">
+				<div class="task-header">
+					<div>task</div>
+					<div>due date</div>
+					<div>status</div>
+					<div>action</div>
+				</div>
+
+				<div class="task-body">
+					<span>No task found</span>
+				</div>
+			</div>
+		</div>
+
+		<script src="./js/script.js"></script>
+	</body>
+</html>
